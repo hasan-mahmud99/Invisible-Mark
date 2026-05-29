@@ -1,0 +1,18 @@
+# Compiled Java artifacts
+*.class
+
+# Common IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# App-generated outputs
+output_*.png
+audio_output_*.wav
